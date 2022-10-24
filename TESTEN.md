@@ -1,6 +1,6 @@
 
-[Accessibility ](github)
+[Accessibility ](github) 
 [keyboard](github)
-[Screenreader](github)
+[Screen reader](github)
 [Interactive elements](github)
 [Headings and landmarks](github)
