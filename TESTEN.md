@@ -3,4 +3,4 @@
 [keyboard](github)
 [Screen reader](github)
 [Interactive elements](github)
-[Headings and landmarks](github)
+[Headings and landmarks](https://github.com/anoukbruinn/all-human-wcag-audit/wiki/Headings-and-landmarks)
