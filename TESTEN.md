@@ -2,5 +2,5 @@
 [Accessibility ](https://github.com/anoukbruinn/all-human-wcag-audit/wiki/Accessibility) 
 [keyboard](github)
 [Screen reader](github)
-[Interactive elements](github)
+[Interactive elements](https://github.com/anoukbruinn/all-human-wcag-audit/wiki/Interactive-elements)
 [Headings and landmarks](https://github.com/anoukbruinn/all-human-wcag-audit/wiki/Headings-and-landmarks)
