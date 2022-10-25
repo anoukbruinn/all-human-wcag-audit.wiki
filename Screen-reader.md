@@ -14,4 +14,4 @@ Nadat je deze hebt aangezet kun je aan de hand met het gebruiken van je toetsenb
 ***
 
 
-[Home](https://github.com/anoukbruinn/all-human-wcag-audit/wiki)
+* [Home](https://github.com/anoukbruinn/all-human-wcag-audit/wiki)
