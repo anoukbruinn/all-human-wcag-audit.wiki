@@ -25,4 +25,4 @@ Dit was bij mij de uitkomst.
 
 
 
-[Home](https://github.com/anoukbruinn/all-human-wcag-audit/wiki)
+* [Home](https://github.com/anoukbruinn/all-human-wcag-audit/wiki)
