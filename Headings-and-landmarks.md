@@ -1,6 +1,11 @@
 Met de extensie Web Developer heb ik onderzocht of google.nl goed is of dat deze nog headings mist. De manier hoe ik dit heb gedaan ging als volgt. 
 
-Ik ben naar [Google.com](https://www.google.nl/) gegaan. Daar heb ik de extensie geselecteerd. Dan kom je op dit beeld:
+Ik ben naar [Google.com](https://www.google.nl/) gegaan. Daar heb ik de extensie geselecteerd. 
+
+De extensie Web Developer: 
+<img width="426" alt="Schermafbeelding 2022-10-26 om 13 06 40" src="https://user-images.githubusercontent.com/112856687/198010753-ac27756f-73d3-4f59-976a-cb13f35a46a1.png">
+
+Dan kom je op dit beeld:
 
 <img width="1680" alt="Schermafbeelding 2022-10-26 om 13 11 29" src="https://user-images.githubusercontent.com/112856687/198011882-45f154cd-3d83-4292-9356-7c100cf5b6ba.png">
 
@@ -10,7 +15,7 @@ Daar selecteer je View document outline. Dit was bij mij de uitkomst
 
 
 
-<img width="426" alt="Schermafbeelding 2022-10-26 om 13 06 40" src="https://user-images.githubusercontent.com/112856687/198010753-ac27756f-73d3-4f59-976a-cb13f35a46a1.png">
+
 
 
 [Home](https://github.com/anoukbruinn/all-human-wcag-audit/wiki)
