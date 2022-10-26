@@ -13,4 +13,4 @@ vervolgens kom je uit op de pagina waar je de accesibility ziet. Bij [Google.com
 
 ***
 
-[Home](https://github.com/anoukbruinn/all-human-wcag-audit/wiki)
+* [Home](https://github.com/anoukbruinn/all-human-wcag-audit/wiki)
