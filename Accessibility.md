@@ -18,4 +18,12 @@ In de ARIA:
 
 ***
 
+In de Contrast:
+<img width="1680" alt="Schermafbeelding 2022-10-26 om 13 11 29" src="https://user-images.githubusercontent.com/112856687/198014329-a8ed2fbd-08d2-409f-b061-52b5676274e2.png">
+<img width="964" alt="Schermafbeelding 2022-10-26 om 13 23 25" src="https://user-images.githubusercontent.com/112856687/198014339-e3b4e586-135b-4a5e-9b46-dbd86b6b4a1b.png">
+<img width="964" alt="Schermafbeelding 2022-10-26 om 13 23 16" src="https://user-images.githubusercontent.com/112856687/198014340-b9a4f14d-34db-4f22-9b72-6c6ad1b5bc80.png">
+<img width="964" alt="Schermafbeelding 2022-10-26 om 13 23 09" src="https://user-images.githubusercontent.com/112856687/198014343-e8966dbe-4f42-4a00-b80c-29706fff1540.png">
+<img width="964" alt="Schermafbeelding 2022-10-26 om 13 22 32" src="https://user-images.githubusercontent.com/112856687/198014344-0a86a705-dcff-446f-a1e8-895722694cd0.png">
+
+
 * [Home](https://github.com/anoukbruinn/all-human-wcag-audit/wiki)
