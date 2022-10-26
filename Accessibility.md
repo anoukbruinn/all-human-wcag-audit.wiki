@@ -10,6 +10,11 @@ vervolgens kom je uit op de pagina waar je de accesibility ziet. Bij [Google.com
 
 
 ***
+De reden dat de Accessibility 79 is en niet 100 komt door deze redenen:
+
+In de ARIA:
+
+<img width="1522" alt="Schermafbeelding 2022-10-26 om 13 22 18" src="https://user-images.githubusercontent.com/112856687/198014185-d745c1d9-d402-40ee-98cb-1c8c7f34e228.png">
 
 ***
 
