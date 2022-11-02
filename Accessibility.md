@@ -5,7 +5,7 @@ Dit is een screenshot van de plek waar je komt als je op inspecteren klikt bij e
 
 Hier selecteer je de opties: Desktop, Accesibility en Navigation (default)
 
-vervolgens kom je uit op de pagina waar je de accesibility ziet. Bij [Google.com](https://www.google.nl/) kom je uit op een accesibility van 79.
+vervolgens kom je uit op de pagina waar je de accesibility ziet. Bij [Google.com](https://www.google.nl/) kom je uit op een accesibility van 79. Dit is te zien in het screenshot, in het rondje staat 79 met een oranje kleur eromheen
 
 <img width="1680" alt="Schermafbeelding 2022-10-26 om 10 44 57" src="https://user-images.githubusercontent.com/112856687/197980287-792158aa-95e0-448b-a7ab-688a4ffbb303.png">
 
