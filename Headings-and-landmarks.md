@@ -23,6 +23,10 @@ Daar selecteer je View document outline.
 Dit was bij mij de uitkomst.
 
 
+<img width="1017" alt="Schermafbeelding 2022-11-02 om 10 38 56" src="https://user-images.githubusercontent.com/112856687/199456178-34d93115-55e9-4b12-910e-18a5335e17ca.png">
+
+Hier is te zien dat deze extensie niet werkt op deze pagina. 
+
 
 
 * [Home](https://github.com/anoukbruinn/all-human-wcag-audit/wiki)
