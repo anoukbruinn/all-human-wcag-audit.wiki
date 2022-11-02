@@ -2,7 +2,7 @@ Met de extensie Web Developer heb ik onderzocht of google.nl goed is of dat deze
 
 Ik ben naar [Google.com](https://www.google.nl/) gegaan. Daar heb ik de extensie geselecteerd. 
 
-De extensie Web Developer: 
+De extensie Web Developer staat in het screenshot hieronder: Deze moet geselecteerd worden. 
 
 <img width="426" alt="Schermafbeelding 2022-10-26 om 13 06 40" src="https://user-images.githubusercontent.com/112856687/198010753-ac27756f-73d3-4f59-976a-cb13f35a46a1.png">
 
